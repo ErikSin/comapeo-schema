@@ -19,6 +19,7 @@ import {
   convertTranslation,
   convertTrack,
   convertRemoteDetectionAlert,
+  convertTodo,
 } from './lib/encode-conversions.js'
 import { ExhaustivenessError } from './lib/utils.js'
 
@@ -89,6 +90,11 @@ export function encode(mapeoDoc: MapeoDocEncode): Buffer {
     }
     case 'remoteDetectionAlert': {
       const message = convertRemoteDetectionAlert(mapeoDoc)
+      protobuf = Encode[mapeoDoc.schemaName](message).finish()
+      break
+    }
+    case 'todo': {
+      const message = convertTodo(mapeoDoc)
       protobuf = Encode[mapeoDoc.schemaName](message).finish()
       break
     }

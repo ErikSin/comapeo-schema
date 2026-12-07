@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "http://mapeo.world/schemas/todo/v1.json",
+  "title": "Todo",
+  "description": "A to-do item within a project",
+  "type": "object",
+  "properties": {
+    "schemaName": {
+      "description": "Must be `todo`",
+      "type": "string",
+      "const": "todo"
+    },
+    "title": {
+      "type": "string",
+      "description": "The to-do item's title",
+      "minLength": 1
+    },
+    "done": {
+      "type": "boolean",
+      "description": "Whether the to-do item has been completed"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Optional free-form notes"
+    },
+    "dueDate": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Optional due date"
+    }
+  },
+  "required": ["schemaName", "title", "done"],
+  "additionalProperties": false
+}

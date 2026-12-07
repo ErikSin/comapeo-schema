@@ -59,5 +59,8 @@ jspm_packages/
 /intermediate
 /generated
 
-# ignore docs directory for now
-/docs
+# Exception for this fork: dist/ is committed deliberately, since this
+# package is consumed as a git dependency (no npm publish, no "prepare"
+# script to build it on install, and `buf` isn't guaranteed to be present
+# wherever it gets installed). See adr/0001-add-todo-data-type.md.
+!/dist

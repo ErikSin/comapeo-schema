@@ -1,0 +1,80 @@
+import { Translation_1 } from './translation/v1.js';
+import { Track_1 } from './track/v1.js';
+import { Todo_1 } from './todo/v1.js';
+import { Role_1 } from './role/v1.js';
+import { RemoteDetectionAlert_1 } from './remoteDetectionAlert/v1.js';
+import { ProjectSettings_1 } from './projectSettings/v1.js';
+import { Preset_1 } from './preset/v1.js';
+import { Observation_1 } from './observation/v1.js';
+import { Icon_1 } from './icon/v1.js';
+import { Field_1 } from './field/v1.js';
+import { DeviceInfo_1 } from './deviceInfo/v1.js';
+import { CoreOwnership_1 } from './coreOwnership/v1.js';
+export type ProtoTypes = Translation_1 | Track_1 | Todo_1 | Role_1 | RemoteDetectionAlert_1 | ProjectSettings_1 | Preset_1 | Observation_1 | Icon_1 | Field_1 | DeviceInfo_1 | CoreOwnership_1;
+/** Union of all Proto Types with schemaName and schemaVersion */
+export type ProtoTypesWithSchemaInfo = (Translation_1 & {
+    schemaName: 'translation';
+    schemaVersion: number;
+}) | (Track_1 & {
+    schemaName: 'track';
+    schemaVersion: number;
+}) | (Todo_1 & {
+    schemaName: 'todo';
+    schemaVersion: number;
+}) | (Role_1 & {
+    schemaName: 'role';
+    schemaVersion: number;
+}) | (RemoteDetectionAlert_1 & {
+    schemaName: 'remoteDetectionAlert';
+    schemaVersion: number;
+}) | (ProjectSettings_1 & {
+    schemaName: 'projectSettings';
+    schemaVersion: number;
+}) | (Preset_1 & {
+    schemaName: 'preset';
+    schemaVersion: number;
+}) | (Observation_1 & {
+    schemaName: 'observation';
+    schemaVersion: number;
+}) | (Icon_1 & {
+    schemaName: 'icon';
+    schemaVersion: number;
+}) | (Field_1 & {
+    schemaName: 'field';
+    schemaVersion: number;
+}) | (DeviceInfo_1 & {
+    schemaName: 'deviceInfo';
+    schemaVersion: number;
+}) | (CoreOwnership_1 & {
+    schemaName: 'coreOwnership';
+    schemaVersion: number;
+});
+/** Union of current proto types */
+export type CurrentProtoTypes = {
+    translation: Translation_1;
+    track: Track_1;
+    todo: Todo_1;
+    role: Role_1;
+    remoteDetectionAlert: RemoteDetectionAlert_1;
+    projectSettings: ProjectSettings_1;
+    preset: Preset_1;
+    observation: Observation_1;
+    icon: Icon_1;
+    field: Field_1;
+    deviceInfo: DeviceInfo_1;
+    coreOwnership: CoreOwnership_1;
+};
+export { Translation_1 };
+export { Track_1 };
+export { Todo_1 };
+export { Role_1 };
+export { RemoteDetectionAlert_1 };
+export { ProjectSettings_1 };
+export { Preset_1 };
+export { Observation_1 };
+export { Icon_1 };
+export { Field_1 };
+export { DeviceInfo_1 };
+export { CoreOwnership_1 };
+/** Union of all valid names of proto types (`${capitalizedSchemaName}_${schemaVersion}`) */
+export type ProtoTypeNames = 'Translation_1' | 'Track_1' | 'Todo_1' | 'Role_1' | 'RemoteDetectionAlert_1' | 'ProjectSettings_1' | 'Preset_1' | 'Observation_1' | 'Icon_1' | 'Field_1' | 'DeviceInfo_1' | 'CoreOwnership_1';

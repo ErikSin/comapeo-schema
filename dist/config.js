@@ -1,0 +1,28 @@
+export const dataTypeIds = {
+    translation: 'cb2327c9a27f',
+    track: '1e353f7ba641',
+    todo: '1e07c2448c99',
+    role: '69acce0ea09b',
+    remoteDetectionAlert: '33a966ee6c90',
+    projectSettings: '626b45fe2942',
+    preset: 'd6aa854b7a99',
+    observation: '31d090df2e16',
+    icon: '97e8cd9f0854',
+    field: '9c5abfbee243',
+    deviceInfo: 'e96e6c68fcc0',
+    coreOwnership: '9d4d39390125',
+};
+export const currentSchemaVersions = {
+    translation: 1,
+    track: 1,
+    todo: 1,
+    role: 1,
+    remoteDetectionAlert: 1,
+    projectSettings: 1,
+    preset: 1,
+    observation: 1,
+    icon: 1,
+    field: 1,
+    deviceInfo: 1,
+    coreOwnership: 1,
+};
