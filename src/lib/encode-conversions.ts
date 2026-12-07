@@ -151,6 +151,14 @@ export const convertDeviceInfo: ConvertFunction<'deviceInfo'> = (mapeoDoc) => {
   }
 }
 
+export const convertTodo: ConvertFunction<'todo'> = (mapeoDoc) => {
+  return {
+    common: convertCommon(mapeoDoc),
+    ...mapeoDoc,
+    dueDate: mapeoDoc.dueDate,
+  }
+}
+
 export const convertCoreOwnership = (
   mapeoDoc: Omit<CoreOwnership, 'versionId' | 'originalVersionId'> &
     CoreOwnershipSignatures

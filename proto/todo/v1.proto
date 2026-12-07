@@ -1,0 +1,19 @@
+syntax = "proto3";
+package mapeo;
+
+import "common/v1.proto";
+import "google/protobuf/timestamp.proto";
+import "options.proto";
+
+message Todo_1 {
+  // **DO NOT CHANGE dataTypeId** generated with `openssl rand -hex 6`
+  option (dataTypeId) = "1e07c2448c99";
+  option (schemaName) = "todo";
+
+  Common_1 common = 1;
+
+  string title = 2 [(required) = true];
+  bool done = 3 [(required) = true];
+  optional string notes = 4;
+  google.protobuf.Timestamp dueDate = 5;
+}

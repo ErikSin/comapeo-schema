@@ -480,4 +480,21 @@ export const goodDocsCompleted = [
     },
     expected: {},
   },
+  {
+    doc: {
+      docId: cachedValues.docId,
+      versionId: cachedValues.versionId,
+      originalVersionId: cachedValues.originalVersionId,
+      schemaName: 'todo',
+      createdAt: cachedValues.createdAt,
+      updatedAt: cachedValues.updatedAt,
+      links: [],
+      deleted: false,
+      title: 'Buy milk',
+      done: false,
+      notes: 'Get the oat milk this time',
+      dueDate: cachedValues.updatedAt,
+    },
+    expected: {},
+  },
 ]

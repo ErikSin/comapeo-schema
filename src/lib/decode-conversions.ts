@@ -408,6 +408,26 @@ export const convertTrack: ConvertFunction<'track'> = (message, versionObj) => {
   }
 }
 
+export const convertTodo: ConvertFunction<'todo'> = (message, versionObj) => {
+  const {
+    common,
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars
+    schemaVersion,
+    title,
+    done,
+    ...rest
+  } = message
+  ensure(title.length, 'todo', 'title')
+  ensure(typeof done === 'boolean', 'todo', 'done')
+  const jsonSchemaCommon = convertCommon(common, versionObj)
+  return {
+    ...jsonSchemaCommon,
+    ...rest,
+    title,
+    done,
+  }
+}
+
 export const convertRemoteDetectionAlert: ConvertFunction<
   'remoteDetectionAlert'
 > = (message, versionObj) => {
